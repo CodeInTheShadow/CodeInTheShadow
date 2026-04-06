@@ -15,6 +15,7 @@
 - 🏛 **C2S Initiative:** Completed the VLSI for Beginners program under the **Chips to Startup (C2S)** initiative at NIELIT Calicut.
 - 🧠 **Technical Edge:** Elite **97% Python logic score** applied to hardware automation and verification.
 - 🎮 Gamer | 🎥 Anime Enthusiast | ⚽ Football Aficionado | 🎹 Keyboardist | 🚀 Always Curious
+<h3 align="center">⏳🛠️ Logic is the foundation; Success is the result! 🎯🚀</h3>
 
 ---
 
@@ -58,10 +59,30 @@
 ---
 
 ## 🔗 Connect with Me  
-
 <p align="center">
-  <a href="https://linkedin.com/in/nehal-alphonso"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:nehalalphonso04@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/nehal-alphonso">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/CodeInTheShadow">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto: nehalalphonso04@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/alphonso_nehal">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://www.facebook.com/Nehal.alphonso">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  </a>
+  <a href="https://x.com/NehalAlphonso">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
+  <a href="https://discord.com/users/754932610681274368">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  </a>
 </p>
 
-<h3 align="center">⏳🛠️ Logic is the foundation; Success is the result! 🎯🚀</h3>
+
+
+<h3 align="center">⏳🛠️ Success is just a bug fix away! 🎯🚀</h3>
