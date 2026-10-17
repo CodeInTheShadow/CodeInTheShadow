@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  🎓 Final Year Electronics & Computer Engineering Student | ⚡ VLSI & Digital Design Aspirant | 🐍 Python Specialist  
+  🎓 2026 BE Graduate of Electronics & Computer Engineering | ⚡ VLSI & Digital Design Aspirant   
 </p>
 
 ---
@@ -13,7 +13,7 @@
 🛠 *Bridging the gap between High-Level Logic and Silicon Architecture!* - 🎓 **Education:** Final Year student at **Padre Conceicao College of Engineering (PCCE), Goa** (CGPA: 8.23/10).
 - 🏆 **VLSI Specialist:** Recognized as a **Top Performer (90% Score)** in VLSI Design by Internshala & IITM Pravartak.
 - 🏛 **C2S Initiative:** Completed the VLSI for Beginners program under the **Chips to Startup (C2S)** initiative at NIELIT Calicut.
-- 🧠 **Technical Edge:** Elite **97% Python logic score** applied to hardware automation and verification.
+- 🧠 **Technical Edge:** Experienced in coding and troubleshooting.
 - 🎮 Gamer | 🎥 Anime Enthusiast | ⚽ Football Aficionado | 🎹 Keyboardist | 🚀 Always Curious
 <h3 align="center">⏳🛠️ Logic is the foundation; Success is the result! 🎯🚀</h3>
 
