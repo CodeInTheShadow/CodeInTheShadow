@@ -10,7 +10,7 @@
 
 ## 🚀 About Me  
 
-🛠 *Bridging the gap between High-Level Logic and Silicon Architecture!* - 🎓 **Education:** Final Year student at **Padre Conceicao College of Engineering (PCCE), Goa** (CGPA: 8.23/10).
+🛠 *Bridging the gap between High-Level Logic and Silicon Architecture!* - 🎓 **Education:** 2026 Graduate from **Padre Conceicao College of Engineering (PCCE), Goa** (CGPA: 8.41/10).
 - 🏆 **VLSI Specialist:** Recognized as a **Top Performer (90% Score)** in VLSI Design by Internshala & IITM Pravartak.
 - 🏛 **C2S Initiative:** Completed the VLSI for Beginners program under the **Chips to Startup (C2S)** initiative at NIELIT Calicut.
 - 🧠 **Technical Edge:** Experienced in coding and troubleshooting.
